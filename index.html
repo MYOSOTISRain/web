@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>树洞 V2.0 - 你的专属留言板</title>
+  <!-- 引入美化后的样式 -->
+  <link rel="stylesheet" href="/239210111/public/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🌳 树洞 V2.0</h1>
+      <p>把想说的话留在这里，无人知晓</p>
+    </header>
+
+    <!-- 留言输入区域 -->
+    <section class="input-area">
+      <div class="form-group">
+        <label for="nickname">你的昵称：</label>
+        <input type="text" id="nickname" placeholder="取一个有趣的昵称吧~">
+      </div>
+      <div class="form-group">
+        <label for="content">想说说什么：</label>
+        <textarea id="content" rows="5" placeholder="在这里输入你的心里话..."></textarea>
+      </div>
+      <button id="submit-btn">发布留言</button>
+      <!-- 错误提示 -->
+      <div id="error-tip" class="error-tip"></div>
+    </section>
+
+    <!-- 留言列表区域 -->
+    <section class="messages-area">
+      <h2>💬 大家的留言</h2>
+      <div id="messages-list" class="messages-list">
+        <!-- 留言内容将通过JS动态渲染 -->
+        <div class="empty-tip">暂无留言，快来成为第一个留言的人吧！</div>
+      </div>
+    </section>
+  </div>
+
+  <!-- 引入前端交互脚本 -->
+  <script src="/239210111/public/js/main.js"></script>
+</body>
+</html>
